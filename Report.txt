@@ -1,0 +1,137 @@
+# Cloud-Based Data Pipeline for Application Log Processing
+
+## 1. Introduction
+
+In modern applications, logs are continuously generated to track system behavior, user activity, and errors. Efficient processing and analysis of these logs are crucial for monitoring system performance and detecting anomalies.
+
+This project implements a real-time data pipeline that collects, processes, and visualizes application logs. Although implemented locally, it simulates a cloud-based architecture and can be extended to cloud platforms.
+
+---
+
+## 2. Objectives
+
+* To design a real-time log processing pipeline
+* To transform raw logs into structured data
+* To generate usage metrics and performance insights
+* To visualize data through an interactive dashboard
+* To detect anomalies and error spikes
+
+---
+
+## 3. System Architecture
+
+The system consists of the following components:
+
+1. **Log Generator**
+
+   * Simulates application logs in real time
+   * Generates INFO and ERROR logs
+
+2. **Processing Layer (ETL)**
+
+   * Extracts log data
+   * Transforms logs into structured format
+   * Stores processed data in CSV
+
+3. **Storage Layer**
+
+   * Local file system (simulates cloud storage)
+
+4. **Visualization Layer**
+
+   * Interactive dashboard using Streamlit
+   * Displays real-time analytics
+
+---
+
+## 4. Architecture Diagram (Mermaid)
+
+```mermaid
+flowchart LR
+
+A[Log Generator] --> B[app.log File]
+B --> C[Log Processing Script]
+C --> D[Processed CSV Data]
+D --> E[Streamlit Dashboard]
+
+E --> F[Real-Time Metrics]
+E --> G[Error Alerts]
+E --> H[Anomaly Detection]
+E --> I[Graphs & Visualization]
+```
+
+---
+
+## 5. Methodology
+
+### Step 1: Log Generation
+
+A Python script continuously generates logs with timestamps and severity levels.
+
+### Step 2: Data Processing
+
+Logs are parsed and converted into structured format (timestamp, level, message).
+
+### Step 3: Data Storage
+
+Processed logs are stored in CSV format for easy access and analysis.
+
+### Step 4: Visualization
+
+A Streamlit dashboard displays:
+
+* Log distribution
+* Time-based trends
+* Error rates
+
+### Step 5: Real-Time Updates
+
+The dashboard auto-refreshes every few seconds to reflect new data.
+
+---
+
+## 6. Features
+
+* Real-time log generation
+* Automated data processing
+* Interactive dashboard
+* Error alert system
+* Anomaly detection
+* Time-series analytics
+
+---
+
+## 7. Technologies Used
+
+* Python
+* Pandas
+* Streamlit
+* Logging module
+
+---
+
+## 8. Results
+
+The system successfully:
+
+* Processes logs in real time
+* Detects error spikes
+* Provides meaningful insights through visualization
+* Simulates a cloud-based pipeline locally
+
+---
+
+## 9. Future Enhancements
+
+* Integration with cloud platforms
+* Real-time streaming using Kafka
+* Machine learning-based anomaly detection
+* Email/SMS alert system
+
+---
+
+## 10. Conclusion
+
+This project demonstrates an efficient and scalable approach to log processing using a data pipeline. It provides real-time insights into system performance and lays the foundation for cloud-based deployment.
+
+---
